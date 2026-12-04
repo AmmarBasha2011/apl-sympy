@@ -1,0 +1,20 @@
+{
+  "name": "sympy",
+  "package": "sympy",
+  "version": "1.0.0",
+  "title": "مكتبة sympy — الرياضيات الرمزية للغة APL",
+  "description": "الرياضيات الرمزية. كلمات عربية للغة APL تلف حزمة sympy.",
+  "entry": "sympy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "sympy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "sympy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-sympy"
+}
